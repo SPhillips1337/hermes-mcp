@@ -59,6 +59,14 @@ To use Hermes MCP with Claude Desktop, add the following to your `claude_desktop
 }
 ```
 
+## 🤖 Agent Intelligence & LTM
+
+This project is optimized for autonomous AI agents using the **Antigravity Agents Prompt Protocol**. 
+
+- **Long-Term Memory (LTM)**: Persistent context, architectural decisions, and lessons learned are stored in the `.antigravity/memories/` directory.
+- **Agent Protocol**: See [AGENTS.md](file:///home/user/hermes-mcp/AGENTS.md) for the development protocol and agent directives.
+- **Bootstrapping**: Use the workflow in [BOOTSTRAP.md](file:///home/user/hermes-mcp/BOOTSTRAP.md) to initialize and verify the project's memory.
+
 ## 🧑‍💻 Development
 
 ### Running the server locally
