@@ -2,6 +2,8 @@
 
 Hermes MCP is a Model Context Protocol (MCP) server that acts as a bridge for the **Hermes Agent**. It enables AI tools, autonomous agents, and IDEs (like Claude Desktop) to leverage Hermes as a powerful sub-agent for offloading complex tasks, performing deep research, or architectural planning.
 
+For more information about the **Hermes Agent**, visit the official website: [https://hermes-agent.nousresearch.com/](https://hermes-agent.nousresearch.com/).
+
 ## 🚀 Overview
 
 The Hermes MCP server exposes the core capabilities of the Hermes Agent through the standard Model Context Protocol. By connecting this server to your preferred AI environment, you can delegate work to Hermes seamlessly.
@@ -24,7 +26,7 @@ This project uses `uv` for lightning-fast Python dependency management.
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/stephen/hermes-mcp.git
+   git clone https://github.com/SPhillips1337/hermes-mcp.git
    cd hermes-mcp
    ```
 
@@ -35,7 +37,7 @@ This project uses `uv` for lightning-fast Python dependency management.
 
 ## ⚙️ Configuration
 
-The server currently expects the Hermes CLI to be installed at `/home/stephen/.local/bin/hermes`. 
+The server currently expects the Hermes CLI to be installed at `/home/user/.local/bin/hermes`. 
 
 ### Claude Desktop Configuration
 
@@ -48,7 +50,7 @@ To use Hermes MCP with Claude Desktop, add the following to your `claude_desktop
       "command": "uv",
       "args": [
         "--directory",
-        "/home/stephen/hermes-mcp",
+        "/home/user/hermes-mcp",
         "run",
         "hermes-mcp"
       ]
